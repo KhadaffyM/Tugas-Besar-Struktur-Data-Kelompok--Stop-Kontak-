@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1797602793 source:c:\c++++\initubezzz\buatbst.cpp
+	"buatbst.h"
+
+1797590472 c:\c++++\initubezzz\buatbst.h
+	<iostream>
+	<string>
+
+1797602713 source:c:\c++++\initubezzz\buatmll.cpp
+	"buatmll.h"
+	<string>
+
+1797592549 c:\c++++\initubezzz\buatmll.h
+	"buatbst.h"
+
+1797604916 source:c:\c++++\initubezzz\main.cpp
+	"buatmll.h"
+
